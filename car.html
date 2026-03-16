@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Car</title>
+    <style>
+        body {
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .car {
+            position: relative;
+            width: 220px;
+        }
+
+        .body {
+            width: 220px;
+            height: 90px;
+            background: #ff3b00;
+        }
+
+        .top {
+            position: absolute;
+            width: 150px;
+            height: 60px;
+            background: #ff3b00;
+            top: -50px;
+            left: 20px;
+        }
+
+        .window {
+            position: absolute;
+            width: 45px;
+            height: 35px;
+            background: #bfe8e6;
+            top: 10px;
+        }
+
+        .w1 {
+            left: 50px;
+        }
+
+        .w2 {
+            left: 105px;
+        }
+
+        .triangle {
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: 35px solid transparent;
+            border-bottom: 40px solid #bfe8e6;
+            top: 10px;
+            left: 10px;
+        }
+
+        .wheel {
+            position: absolute;
+            width: 70px;
+            height: 70px;
+            background: black;
+            border-radius: 50%;
+            bottom: -35px;
+        }
+
+        .wheel:after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #ccc;
+            border-radius: 50%;
+            top: 25px;
+            left: 25px;
+        }
+
+        .wheel1 {
+            left: 20px;
+        }
+
+        .wheel2 {
+            right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="car">
+        <div class="top">
+            <div class="triangle"></div>
+            <div class="window w1"></div>
+            <div class="window w2"></div>
+        </div>
+
+        <div class="body"></div>
+
+        <div class="wheel wheel1"></div>
+        <div class="wheel wheel2"></div>
+    </div>
+
+</body>
+
+</html>
